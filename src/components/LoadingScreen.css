@@ -1,0 +1,127 @@
+.ls-root {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #080808;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: lsFadeIn 0.4s ease both;
+}
+
+.ls-root.ls-exit {
+  animation: lsFadeOut 0.5s ease both;
+  pointer-events: none;
+}
+
+@keyframes lsFadeIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lsFadeOut { from { opacity: 1; } to { opacity: 0; } }
+
+/* ── Subtle grid background ───────────────────────────────────────────── */
+.ls-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(200,169,126,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,169,126,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: lsGridPan 8s linear infinite;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 0%, transparent 100%);
+}
+
+@keyframes lsGridPan {
+  from { background-position: 0 0; }
+  to   { background-position: 60px 60px; }
+}
+
+/* ── Center content ───────────────────────────────────────────────────── */
+.ls-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  animation: lsSlideUp 0.6s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+@keyframes lsSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Logo icon ────────────────────────────────────────────────────────── */
+.ls-logo {
+  margin-bottom: 0.5rem;
+  animation: lsSpin 6s linear infinite;
+}
+
+@keyframes lsSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.ls-logo-icon {
+  font-size: 2.2rem;
+  color: var(--accent);
+  display: block;
+  line-height: 1;
+  filter: drop-shadow(0 0 18px rgba(200,169,126,0.45));
+}
+
+/* ── Title letters ────────────────────────────────────────────────────── */
+.ls-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--text-1);
+  margin: 0;
+  display: flex;
+  gap: 0.04em;
+}
+
+.ls-letter {
+  display: inline-block;
+  opacity: 0;
+  animation: lsLetterIn 0.5s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+@keyframes lsLetterIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Subtitle ─────────────────────────────────────────────────────────── */
+.ls-sub {
+  font-size: 0.72rem;
+  color: var(--text-3);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0;
+  animation: lsFadeIn 0.6s 0.8s ease both;
+}
+
+/* ── Progress bar ─────────────────────────────────────────────────────── */
+.ls-bar-wrap {
+  width: 160px;
+  height: 1px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 1px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+  animation: lsFadeIn 0.4s 0.5s ease both;
+}
+
+.ls-bar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 1px;
+  animation: lsProgress 1.6s cubic-bezier(0.4,0,0.2,1) 0.3s both;
+  box-shadow: 0 0 8px rgba(200,169,126,0.6);
+}
+
+@keyframes lsProgress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}

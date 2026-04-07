@@ -1,0 +1,126 @@
+.excel-import {
+  background: rgba(255,255,255,0.015);
+  border: 1px dashed rgba(200,169,126,0.2);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.excel-import-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.excel-import-options { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.excel-merge-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--text-3);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.excel-merge-label input { accent-color: var(--accent); cursor: pointer; }
+
+.excel-import-btns { display: flex; gap: 0.5rem; flex-shrink: 0; }
+
+.btn-excel-template {
+  padding: 0.45rem 0.85rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-3);
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-excel-template:hover {
+  background: rgba(255,255,255,0.04);
+  color: var(--text-2);
+  border-color: var(--border-hover);
+}
+
+.btn-excel-import {
+  padding: 0.45rem 1rem;
+  background: var(--accent-dim);
+  border: 1px solid rgba(200,169,126,0.3);
+  border-radius: var(--radius-sm);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-excel-import:hover {
+  background: var(--accent-mid);
+  border-color: rgba(200,169,126,0.5);
+}
+
+.excel-format-hint {
+  font-size: 0.7rem;
+  color: var(--text-3);
+  opacity: 0.7;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.excel-format-hint strong { color: var(--text-3); opacity: 1; }
+
+/* ── Status banner ────────────────────────────────────────────────────── */
+.excel-status {
+  position: relative;
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 2.4rem 0.65rem 0.85rem;
+  font-size: 0.78rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.excel-status-ok    { background: rgba(74,222,128,0.07);  border: 1px solid rgba(74,222,128,0.18);  color: var(--green); }
+.excel-status-warn  { background: rgba(251,191,36,0.07);  border: 1px solid rgba(251,191,36,0.18);  color: var(--amber); }
+.excel-status-error { background: rgba(248,113,113,0.07); border: 1px solid rgba(248,113,113,0.18); color: var(--red);   }
+
+.excel-status-file { font-weight: 600; font-size: 0.72rem; opacity: 0.75; }
+.excel-status-msg  { font-weight: 600; }
+
+.excel-status-errors {
+  margin: 0.1rem 0 0;
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.excel-status-errors li { opacity: 0.8; }
+
+.excel-status-dismiss {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  color: inherit;
+  opacity: 0.55;
+  cursor: pointer;
+  font-size: 0.72rem;
+  padding: 0.1rem 0.28rem;
+  border-radius: 4px;
+}
+
+.excel-status-dismiss:hover { opacity: 1; background: rgba(255,255,255,0.07); }

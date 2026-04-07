@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/daa-project/static/css/main.8bcf5795.css",
+    "main.js": "/daa-project/static/js/main.19bbd7e0.js",
+    "static/js/453.40656d62.chunk.js": "/daa-project/static/js/453.40656d62.chunk.js",
+    "index.html": "/daa-project/index.html",
+    "main.8bcf5795.css.map": "/daa-project/static/css/main.8bcf5795.css.map",
+    "main.19bbd7e0.js.map": "/daa-project/static/js/main.19bbd7e0.js.map",
+    "453.40656d62.chunk.js.map": "/daa-project/static/js/453.40656d62.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8bcf5795.css",
+    "static/js/main.19bbd7e0.js"
+  ]
+}

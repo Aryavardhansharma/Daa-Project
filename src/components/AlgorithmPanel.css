@@ -1,0 +1,195 @@
+.algo-panel {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.algo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.65rem;
+}
+
+/* ── Algorithm cards ──────────────────────────────────────────────────── */
+.algo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding: 1rem 1.1rem;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+  color: var(--text-2);
+}
+
+.algo-card:hover {
+  background: rgba(200,169,126,0.04);
+  border-color: rgba(200,169,126,0.2);
+  transform: translateY(-1px);
+}
+
+.algo-card.active {
+  background: var(--accent-dim);
+  border-color: rgba(200,169,126,0.4);
+  box-shadow: 0 0 0 3px rgba(200,169,126,0.07);
+}
+
+.algo-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.algo-icon { font-size: 1.4rem; }
+
+.algo-tag {
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.algo-name {
+  font-weight: 600;
+  font-size: 0.87rem;
+  color: var(--text-1);
+}
+
+.algo-complexity {
+  font-size: 0.7rem;
+  color: var(--text-3);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── Detail card ──────────────────────────────────────────────────────── */
+.algo-detail-header {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  margin-bottom: 1.1rem;
+}
+
+.algo-icon-lg { font-size: 2.2rem; flex-shrink: 0; }
+
+.algo-detail-header h3 {
+  margin: 0 0 0.3rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--text-1);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.algo-detail-header p {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.algo-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 90px;
+}
+
+.meta-label {
+  font-size: 0.65rem;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-weight: 600;
+}
+
+.meta-value {
+  font-size: 0.88rem;
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+code.meta-value {
+  font-family: 'JetBrains Mono', monospace;
+  background: var(--accent-dim);
+  padding: 0.12rem 0.45rem;
+  border-radius: 5px;
+  font-size: 0.77rem;
+  color: var(--accent);
+}
+
+.warning-box {
+  margin-top: 0.85rem;
+  padding: 0.65rem 1rem;
+  background: rgba(251,191,36,0.06);
+  border: 1px solid rgba(251,191,36,0.18);
+  border-radius: var(--radius-sm);
+  color: var(--amber);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+/* ── Action row ───────────────────────────────────────────────────────── */
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-run {
+  padding: 0.68rem 2.2rem;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: #0a0a0a;
+  font-weight: 700;
+  font-size: 0.93rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-run:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 6px 24px rgba(200,169,126,0.35);
+  transform: translateY(-1px);
+}
+
+/* ── Running indicator ────────────────────────────────────────────────── */
+.running-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--accent);
+  font-size: 0.87rem;
+  font-weight: 500;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid rgba(200,169,126,0.2);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
